@@ -4,8 +4,8 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Start-By Planner</title>
-    <script type="module" crossorigin src="./assets/index-C22dOvd6.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-D_9Y85b9.css">
+    <script type="module" crossorigin src="./assets/index-yyzH1MdS.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CbFkvkfW.css">
   </head>
   <body>
     <div id="toast-stack" class="toast-stack" role="status" aria-live="polite"></div>
@@ -35,6 +35,16 @@
                 </div>
                 <div class="setting-control">
                   <input id="pace-input" type="number" min="0.5" max="12" step="0.5" />
+                  <span>hours a day</span>
+                </div>
+              </div>
+              <div class="setting">
+                <div class="setting-text">
+                  <label class="setting-name" for="daily-limit-input">Daily limit</label>
+                  <p class="setting-help">About how many hours you can study in a day, across all assignments. Coming up warns you when a day needs more.</p>
+                </div>
+                <div class="setting-control">
+                  <input id="daily-limit-input" type="number" min="0.5" max="16" step="0.5" />
                   <span>hours a day</span>
                 </div>
               </div>
@@ -113,6 +123,7 @@
 
           <section aria-labelledby="upcoming-heading">
             <h2 id="upcoming-heading">Coming up <span class="section-count" id="upcoming-count" hidden></span></h2>
+            <p class="crowded-warning" id="crowded-warning" role="status" hidden></p>
             <p class="section-hint">Not yet. Each one moves up on its start-by date.</p>
             <div id="upcoming-list" class="list"></div>
           </section>
