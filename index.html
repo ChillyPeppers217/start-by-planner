@@ -4,8 +4,8 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Start-By Planner</title>
-    <script type="module" crossorigin src="./assets/index-CIJu9Irp.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-FWXWCoRh.css">
+    <script type="module" crossorigin src="./assets/index-Dx-6n3-6.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BJ2p67eX.css">
   </head>
   <body>
     <div id="toast-stack" class="toast-stack" role="status" aria-live="polite"></div>
@@ -88,6 +88,25 @@
                   <button id="add-course-btn" class="course-btn" type="button">Add course</button>
                 </div>
                 <p class="settings-status" id="course-status" role="status"></p>
+              </div>
+              <div class="setting setting-wide" id="backup-setting">
+                <div class="setting-text">
+                  <h3 class="setting-name">Backup</h3>
+                  <p class="setting-help">Save a file of your assignments, courses, and timer times, to keep safe or open on another device. Restoring adds a backup's assignments to the ones you have.</p>
+                </div>
+                <div class="backup-actions">
+                  <button id="download-backup-btn" class="course-btn" type="button">Download backup</button>
+                  <button id="restore-backup-btn" class="course-btn" type="button">Restore from file</button>
+                  <input id="backup-file-input" type="file" accept=".json,application/json" hidden />
+                </div>
+                <div class="backup-confirm" id="backup-confirm" role="alertdialog" aria-labelledby="backup-confirm-text" hidden>
+                  <p id="backup-confirm-text"></p>
+                  <div class="backup-actions">
+                    <button id="backup-add-btn" class="course-btn backup-add" type="button">Add them</button>
+                    <button id="backup-cancel-btn" class="course-btn" type="button">Cancel</button>
+                  </div>
+                </div>
+                <p class="settings-status" id="backup-status" role="status"></p>
               </div>
               <p class="settings-status" id="settings-status" role="status"></p>
               <button id="settings-done-btn" class="settings-done" type="button">Done</button>
